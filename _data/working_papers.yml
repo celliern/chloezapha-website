@@ -33,7 +33,7 @@ main:
     authors: with Anne Epaulard, <strong>Dec. 2026</strong>
     #conference_short: WP
     conference: Banque de France - Working Paper WP1015
-    pdf: ./assets/files/Court_JLE_full.pdf
+    pdf: ./assets/files/JLE_full.pdf
     appendix: ./assets/files/Court_JLE_appendix_v3.pdf
     #code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
     #page: https://class-il.mpi-inf.mpg.de/mnemonics/
