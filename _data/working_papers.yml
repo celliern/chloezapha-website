@@ -30,11 +30,11 @@ main:
     image: ./assets/img/floods_relocation.png
     
   - title: Does merging small bankruptcy courts increase their efficiency?
-    authors: with Anne Epaulard, <strong>Oct. 2025</strong>
+    authors: with Anne Epaulard, <strong>Dec. 2026</strong>
     #conference_short: WP
     conference: Banque de France - Working Paper WP1015
-    pdf: https://www.banque-france.fr/system/files/2025-10/WP1015.pdf
-    appendix: ./assets/files/Merging_Court_Online-Appendix.pdf
+    pdf: ./assets/files/Court_JLE_full.pdf
+    appendix: ./assets/files/Court_JLE_appendix_v3.pdf
     #code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
     #page: https://class-il.mpi-inf.mpg.de/mnemonics/
     #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
