@@ -1,5 +1,24 @@
 main:
 
+  - title: Does merging small bankruptcy courts increase their efficiency?
+    authors: with Anne Epaulard, <strong>Dec. 2026</strong>
+    #conference_short: WP
+    conference: Banque de France - Working Paper WP1015
+    pdf: ./assets/files/JLE_full.pdf
+    appendix: ./assets/files/Court_JLE_appendix_v3.pdf
+    #code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
+    #page: https://class-il.mpi-inf.mpg.de/mnemonics/
+    #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
+    notes: R&R JLE
+    image: ./assets/img/courts.png
+
+  - title: "Tracing Banks' Credit Allocation to their Profits"
+    authors: with Anne Duquerroy, Adrien Matray, Farzad Saidi, <strong>Nov. 2026</strong>
+    conference: CEPR Discussion Paper DP17072
+    notes: R&R RoF
+    pdf: https://cepr.org/publications/dp17072
+    image: ./assets/img/G_gap.png
+    
   - title: "French Non-Financial Corporate Data: Guidelines, Coverage, Quality, And Starter Code For Banque De France Databases"
     authors: with Frédéric Vinas, <strong>Oct. 2026</strong>
     #conference_short: WP
@@ -10,13 +29,6 @@ main:
     #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
     #notes: Submitted JEEM
     image: ./assets/img/Fig_Fiben_WP.png
-
-  - title: "Tracing Banks' Credit Allocation to their Profits"
-    authors: with Anne Duquerroy, Adrien Matray, Farzad Saidi, <strong>Nov. 2026</strong>
-    conference: CEPR Discussion Paper DP17072
-    notes: R&R RoF
-    pdf: https://cepr.org/publications/dp17072
-    image: ./assets/img/G_gap.png
     
   - title: The Impact of Floods on Firm Performance and Relocation
     authors: with Nicoletta Berardi, Paul Vertier, Elie Malhaire, Jules Tapin, <strong>June 2026</strong>
@@ -29,18 +41,6 @@ main:
     notes: Submitted
     image: ./assets/img/floods_relocation.png
     
-  - title: Does merging small bankruptcy courts increase their efficiency?
-    authors: with Anne Epaulard, <strong>Dec. 2026</strong>
-    #conference_short: WP
-    conference: Banque de France - Working Paper WP1015
-    pdf: ./assets/files/JLE_full.pdf
-    appendix: ./assets/files/Court_JLE_appendix_v3.pdf
-    #code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    #page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: R&R JEL
-    image: ./assets/img/courts.png
-
   - title: Access to Bank Credit after Emerging from Corporate Bankruptcy
     authors: <strong>Nov. 2023</strong>
     #conference_short: WP
