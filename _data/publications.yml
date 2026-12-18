@@ -1,5 +1,12 @@
 main:
 
+  - title: "Tracing Banks' Credit Allocation to their Profits"
+    authors: with Anne Duquerroy, Adrien Matray, Farzad Saidi, <strong>Dec. 2026</strong>
+    conference: Review of Finance
+    conference_short: RF
+    pdf: http://www.farzadsaidi.com/papers/reg_deposits.pdf
+    image: ./assets/img/G_gap.png
+    
   - title: Bankruptcy Costs and the Design of Preventive Restructuring Procedures
     authors: with Anne Epaulard, Volume 196, Pages 229-250, <strong>April 2022</strong> 
     conference_short: JEBO
