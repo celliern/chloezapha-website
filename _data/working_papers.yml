@@ -9,7 +9,7 @@ main:
     #code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
     #page: https://class-il.mpi-inf.mpg.de/mnemonics/
     #bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: R&R JLE
+    notes: Conditionally Accepted JLE
     image: ./assets/img/courts.png
     
   - title: "French Non-Financial Corporate Data: Guidelines, Coverage, Quality, And Starter Code For Banque De France Databases"
