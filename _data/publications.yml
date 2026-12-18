@@ -4,6 +4,7 @@ main:
     authors: with Anne Duquerroy, Adrien Matray, Farzad Saidi, <strong>Dec. 2026</strong>
     conference: Review of Finance
     conference_short: RF
+    code: https://github.com/amatray/tracing-banks-credit-allocation
     pdf: http://www.farzadsaidi.com/papers/reg_deposits.pdf
     image: ./assets/img/G_gap.png
     
